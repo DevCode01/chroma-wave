@@ -1,0 +1,6 @@
+chroma-wave
+*.o
+*.full
+__pycache__/
+*.pyc
+.DS_Store
